@@ -1,0 +1,1 @@
+Welcome to the js-the-right-way wiki!
